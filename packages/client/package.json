@@ -17,7 +17,7 @@
     "@heejun/deskcloud": "^0.1.0",
     "@resume/shared": "workspace:*",
     "date-fns": "^4.4.0",
-    "firebase": "^12.15.0"
+    "firebase": "^13.4.0"
   },
   "devDependencies": {
     "@babel/core": "^8.0.1",
