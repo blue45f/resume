@@ -103,8 +103,8 @@ importers:
         specifier: ^5.101.0
         version: 5.101.0(@tanstack/react-query@5.100.14(react@19.2.7))(react@19.2.7)
       '@tiptap/extension-character-count':
-        specifier: ^3.27.1
-        version: 3.34.0(@tiptap/extensions@3.24.0(@tiptap/core@3.24.0(@tiptap/pm@3.34.0))(@tiptap/pm@3.34.0))
+        specifier: ^3.35.1
+        version: 3.35.1(@tiptap/extensions@3.24.0(@tiptap/core@3.24.0(@tiptap/pm@3.34.0))(@tiptap/pm@3.34.0))
       '@tiptap/extension-link':
         specifier: ^3.26.1
         version: 3.26.1(@tiptap/core@3.24.0(@tiptap/pm@3.34.0))(@tiptap/pm@3.34.0)
@@ -4656,10 +4656,10 @@ packages:
     peerDependencies:
       '@tiptap/extension-list': 3.24.0
 
-  '@tiptap/extension-character-count@3.34.0':
-    resolution: {integrity: sha512-bV0agK3QzB5nXFDEkuq4VNhaNCsPQh7YlBVaFbgxXAzRKo1oYOhBtVErXB8LKIg3vJmnl9pQc3xwTBqCT8JVcA==}
+  '@tiptap/extension-character-count@3.35.1':
+    resolution: {integrity: sha512-OJaWMpMKTH1u+h+79g0SjGUtp4ZZKqAcXbAEqRoHJdbvKiXwfvmCVcYp3NnOrMcN1eQEK/g0eAV5J3MM2vR5hw==}
     peerDependencies:
-      '@tiptap/extensions': 3.34.0
+      '@tiptap/extensions': 3.35.1
 
   '@tiptap/extension-code-block@3.24.0':
     resolution: {integrity: sha512-NZglw4oHoH6oJ5+HvxxQCYk+wODJmsxzUpRQdsOmje08sekQH+Zt9i4UKimBhg4urpd5r+dKXTslab9a5eQ86w==}
@@ -14767,7 +14767,7 @@ snapshots:
     dependencies:
       '@tiptap/extension-list': 3.24.0(@tiptap/core@3.24.0(@tiptap/pm@3.24.0))(@tiptap/pm@3.24.0)
 
-  '@tiptap/extension-character-count@3.34.0(@tiptap/extensions@3.24.0(@tiptap/core@3.24.0(@tiptap/pm@3.34.0))(@tiptap/pm@3.34.0))':
+  '@tiptap/extension-character-count@3.35.1(@tiptap/extensions@3.24.0(@tiptap/core@3.24.0(@tiptap/pm@3.34.0))(@tiptap/pm@3.34.0))':
     dependencies:
       '@tiptap/extensions': 3.24.0(@tiptap/core@3.24.0(@tiptap/pm@3.24.0))(@tiptap/pm@3.24.0)
 
