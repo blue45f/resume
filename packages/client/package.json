@@ -28,8 +28,11 @@
     "@rolldown/plugin-babel": "^0.2.3",
     "@storybook/addon-a11y": "^10.4.2",
     "@storybook/react-vite": "^10.4.1",
+    "@tailwindcss/vite": "^4.3.5",
+    "@vitejs/plugin-react": "^6.0.2",
     "@vitest/coverage-v8": "^4.1.8",
     "babel-plugin-react-compiler": "^1.0.0",
-    "storybook": "^10.4.6"
+    "storybook": "^10.4.6",
+    "vite": "^8.0.16"
   }
 }
