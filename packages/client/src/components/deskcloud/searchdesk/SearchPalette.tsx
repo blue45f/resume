@@ -881,4 +881,3 @@ export function SearchBox(props: SearchBoxProps): ReactElement {
 }
 
 export default SearchPalette
-export { SearchDeskError }
